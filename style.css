@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --navy: #172536;
+    --orange: #f28c28;
+    --light: #f4f5f7;
+    --white: #ffffff;
+    --dark: #101820;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: white;
+    color: var(--navy);
+}
+
+.section-padding {
+    padding: 90px 0;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+h2 span {
+    color: var(--orange);
+}
+
+.section-tag {
+    color: var(--orange);
+    letter-spacing: 3px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.description {
+    color: #777;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(23, 37, 54, .97);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: 800;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.navbar-brand span,
+footer h3 span {
+    color: var(--orange);
+}
+
+.nav-link {
+    color: white !important;
+    margin: 0 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: var(--orange) !important;
+}
+
+.btn-orange {
+    background: var(--orange);
+    color: white;
+    border: 1px solid var(--orange);
+    padding: 12px 24px;
+    font-weight: 700;
+    border-radius: 3px;
+    transition: .3s;
+}
+
+.btn-orange:hover {
+    background: transparent;
+    color: var(--orange);
+}
+
+/* Hero */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(10, 20, 30, .72), rgba(10, 20, 30, .72)),
+        url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1800") center/cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+    padding-top: 80px;
+}
+
+.hero-tag {
+    color: var(--orange);
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 78px);
+    font-weight: 800;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero-content p {
+    color: #ddd;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+/* Statistics */
+.stats-section {
+    background: var(--navy);
+    color: white;
+    padding: 45px 0;
+}
+
+.stats-section h2 {
+    color: var(--orange);
+    font-size: 38px;
+}
+
+.stats-section p {
+    color: #ddd;
+    font-size: 13px;
+}
+
+/* About */
+.about-img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Services */
+.services-section {
+    background: var(--light);
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    height: 100%;
+    border-bottom: 3px solid transparent;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--orange);
+    box-shadow: 0 10px 30px #0002;
+}
+
+.service-card i {
+    font-size: 38px;
+    color: var(--orange);
+    margin-bottom: 22px;
+}
+
+.service-card h4 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.8;
+}
+
+/* Projects */
+.filter-btn {
+    background: transparent;
+    border: 1px solid var(--orange);
+    color: var(--navy);
+    padding: 10px 22px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: .3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--orange);
+    color: white;
+}
+
+.project-card {
+    position: relative;
+    overflow: hidden;
+    height: 300px;
+    border-radius: 5px;
+    background: var(--navy);
+}
+
+.project-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.project-card:hover img {
+    transform: scale(1.08);
+    opacity: .65;
+}
+
+.project-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .9));
+    color: white;
+}
+
+.project-info span {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.project-info h4 {
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+/* Why Choose Us */
+.why-section {
+    background: var(--light);
+}
+
+.feature {
+    display: flex;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.feature i {
+    color: var(--orange);
+    font-size: 23px;
+}
+
+.feature h5 {
+    font-weight: 700;
+}
+
+.feature p {
+    color: #777;
+    font-size: 13px;
+}
+
+.why-img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* CTA */
+.cta-section {
+    background: var(--navy);
+    color: white;
+    padding: 90px 20px;
+}
+
+.cta-section h2 {
+    margin: 15px 0;
+}
+
+.cta-section p:not(.section-tag) {
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+/* Contact */
+.contact-icon {
+    color: var(--orange);
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+#contact p {
+    color: #777;
+}
+
+/* Contact Form */
+.contact-box {
+    max-width: 800px;
+    background: var(--light);
+    padding: 35px;
+    border-radius: 5px;
+}
+
+.form-control,
+.form-select {
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 3px #f28c2820;
+}
+
+/* Footer */
+footer {
+    background: #101820;
+    color: white;
+    padding: 45px 0 20px;
+}
+
+footer h3 {
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+footer p {
+    color: #aaa;
+    margin-top: 15px;
+}
+
+.social-links a {
+    color: var(--orange);
+    font-size: 23px;
+    margin: 10px;
+}
+
+.social-links a:hover {
+    color: white;
+}
+
+footer hr {
+    border-color: #ffffff44;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .hero {
+        text-align: center;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .about-img,
+    .why-img {
+        height: 300px;
+    }
+
+    .contact-box {
+        padding: 20px;
+    }
+
+    .project-card {
+        height: 260px;
+    }
+}
